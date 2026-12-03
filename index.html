@@ -1,0 +1,681 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07797A">
+<meta name="description" content="Nayan Jyoti Netra Parikshan Kendra, Kakor Tiraha, Auraiya. Eye tests, cataract consultation, eye treatment, spectacles and repairs with Dr. Vivek Tiwari.">
+<title>Nayan Jyoti Netra Parikshan Kendra</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{-webkit-text-size-adjust:100%}
+body{margin:0}
+img{max-width:100%}
+[hidden]{display:none!important}
+</style>
+<style>
+/* Layout: phone-first app shell. Sticky header, one column of cards, bottom tab bar. Eye-chart letters in the hero, teal brand, coral for the main action. */
+:root{
+  --bg:#F3F7FA; --surface:#FFFFFF; --surface2:#E6EEF4; --ink:#0F202D; --muted:#51657A; --line:#D3DEE8;
+  --brand:#07797A; --brand-ink:#FFFFFF; --pop:#D4321C; --pop-ink:#FFFFFF;
+  --sun:#FFD04A; --sun-ink:#3A2B00; --lilac:#DDD2FF; --lilac-ink:#2A1A66;
+  --mint:#C3EEDF; --mint-ink:#134536; --peach:#FFD8CE; --peach-ink:#5A1A0D;
+  --warn-bg:#FFF1D6; --warn-ink:#5C3A00; --ok:#16794A;
+  --display:'Space Grotesk','Noto Sans Devanagari',system-ui,sans-serif;
+  --body:'Inter','Noto Sans Devanagari',system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0A141C; --surface:#12212C; --surface2:#1B2E3C; --ink:#EAF2F8; --muted:#9DB2C3; --line:#274255;
+  --brand:#2CC7C0; --brand-ink:#04201F; --pop:#FF7A64; --pop-ink:#2A0802;
+  --sun:#FFD04A; --sun-ink:#3A2B00; --lilac:#43377F; --lilac-ink:#EDE6FF;
+  --mint:#174B40; --mint-ink:#CFF3E8; --peach:#5A2A22; --peach-ink:#FFE0D9;
+  --warn-bg:#3A2D12; --warn-ink:#FFE2A8; --ok:#5BD99B; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0A141C; --surface:#12212C; --surface2:#1B2E3C; --ink:#EAF2F8; --muted:#9DB2C3; --line:#274255;
+  --brand:#2CC7C0; --brand-ink:#04201F; --pop:#FF7A64; --pop-ink:#2A0802;
+  --sun:#FFD04A; --sun-ink:#3A2B00; --lilac:#43377F; --lilac-ink:#EDE6FF;
+  --mint:#174B40; --mint-ink:#CFF3E8; --peach:#5A2A22; --peach-ink:#FFE0D9;
+  --warn-bg:#3A2D12; --warn-ink:#FFE2A8; --ok:#5BD99B; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5;
+  padding-block:0 8px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:25}
+.app{max-width:560px;margin:0 auto;min-width:0}
+h1,h2,h3{font-family:var(--display);margin:0;line-height:1.15;text-wrap:balance}
+h1{font-size:1.85rem;letter-spacing:-.01em}
+h2{font-size:1.4rem}
+h3{font-size:1.05rem}
+p{margin:0}
+.muted{color:var(--muted)}
+.small{font-size:.88rem}
+.eyebrow{font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+svg.i{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0}
+.brand{display:flex;gap:10px;align-items:center;min-width:0}
+.mark{width:42px;height:42px;border-radius:13px;background:var(--brand);color:var(--brand-ink);display:grid;place-items:center;flex:none}
+.brand b{font-family:var(--display);font-size:1.05rem;line-height:1.1;display:block}
+.brand small{color:var(--muted);font-size:.78rem;display:block}
+.tools{display:flex;gap:8px;flex:none}
+.iconbtn{min-width:44px;height:44px;border-radius:14px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);display:grid;place-items:center;font:600 .85rem var(--body);cursor:pointer;padding:0 10px}
+main{padding:6px 0 120px;display:flex;flex-direction:column;gap:16px;min-width:0}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 18px;border-radius:16px;border:2px solid transparent;font:600 1rem var(--body);cursor:pointer;text-decoration:none;color:inherit;background:none}
+.btn.pop{background:var(--pop);color:var(--pop-ink)}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn.brand{background:var(--brand);color:var(--brand-ink)}
+.btn.soft{background:var(--surface2);color:var(--ink)}
+.btn.ghost{border-color:currentColor}
+.btn.sm{min-height:40px;padding:0 14px;font-size:.9rem;border-radius:12px}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+
+.hero{background:var(--brand);color:var(--brand-ink);border-radius:28px;padding:22px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center}
+.hero-t{display:flex;flex-direction:column;gap:12px;min-width:0}
+.hero .dr{font-weight:600}
+.chart{font-family:var(--display);font-weight:700;display:flex;flex-direction:column;align-items:center;line-height:1;gap:8px;opacity:.92;padding-left:4px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:16px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.card.warn{background:var(--warn-bg);color:var(--warn-ink);border-color:transparent}
+.strip{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--sun);color:var(--sun-ink);border-radius:22px;padding:16px;flex-wrap:wrap}
+.strip b{font-family:var(--display);font-size:1.3rem}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tile{display:flex;flex-direction:column;align-items:flex-start;gap:14px;text-align:left;min-height:116px;padding:16px;border-radius:22px;border:0;font:inherit;cursor:pointer;min-width:0}
+.tile b{font-family:var(--display);font-size:1.02rem;line-height:1.2}
+.tile .ib{width:40px;height:40px;border-radius:12px;background:rgba(255,255,255,.55);display:grid;place-items:center}
+.t-sun{background:var(--sun);color:var(--sun-ink)} .t-lilac{background:var(--lilac);color:var(--lilac-ink)}
+.t-mint{background:var(--mint);color:var(--mint-ink)} .t-peach{background:var(--peach);color:var(--peach-ink)}
+[data-theme="dark"] .tile .ib{background:rgba(255,255,255,.14)}
+.info{display:flex;gap:12px;align-items:flex-start}
+.info .i{margin-top:2px;color:var(--brand)}
+.info div{min-width:0;overflow-wrap:anywhere}
+
+.probs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.prob{display:flex;flex-direction:column;align-items:flex-start;gap:10px;text-align:left;min-height:108px;padding:14px;border-radius:20px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font:600 .95rem/1.28 var(--body);cursor:pointer;min-width:0}
+.prob .ib{width:40px;height:40px;border-radius:13px;display:grid;place-items:center;background:var(--surface2);color:var(--brand)}
+.prob.urgent .ib{background:var(--peach);color:var(--peach-ink)}
+.photo{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:14px;display:block;background:var(--surface2)}
+.steps{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px;counter-reset:s}
+.steps li{display:flex;gap:12px;align-items:flex-start;counter-increment:s}
+.steps li::before{content:counter(s);flex:none;width:28px;height:28px;border-radius:50%;background:var(--brand);color:var(--brand-ink);display:grid;place-items:center;font:700 .85rem var(--display)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 6px;scrollbar-width:thin}
+.chip{flex:none;min-height:42px;padding:0 15px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font:500 .92rem var(--body);cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip small{opacity:.75;font-size:.78rem}
+.wrapchips{display:flex;flex-wrap:wrap;gap:8px}
+
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.frame{display:flex;flex-direction:column;gap:8px;padding:12px;border-radius:20px;background:var(--surface);border:1px solid var(--line);min-width:0}
+.frame .art{background:var(--surface2);border-radius:14px;padding:8px}
+.frame b{font-family:var(--display);font-size:.98rem}
+svg.gl{display:block;width:100%;height:auto;max-width:100%}
+.price{font-weight:600;font-variant-numeric:tabular-nums}
+
+.pv{position:sticky;top:calc(env(safe-area-inset-top,0px) + 66px);z-index:5;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:12px;display:flex;flex-direction:column;gap:8px;box-shadow:0 8px 24px rgba(0,0,0,.08)}
+.pv .art{background:var(--surface2);border-radius:14px;padding:6px 10px}
+.pv .tot{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.pv .tot b{font-family:var(--display);font-size:1.6rem;font-variant-numeric:tabular-nums}
+.shapes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.shape{min-height:72px;border-radius:16px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font:500 .8rem var(--body);cursor:pointer;padding:6px}
+.shape svg{width:56px;height:34px;fill:none;stroke:currentColor;stroke-width:6}
+.shape[aria-pressed="true"]{border-color:var(--brand);background:var(--surface2);box-shadow:inset 0 0 0 1.5px var(--brand)}
+.swatches{display:flex;flex-wrap:wrap;gap:10px}
+.sw{width:44px;height:44px;border-radius:50%;border:2px solid var(--line);cursor:pointer;padding:0}
+.sw[aria-pressed="true"]{box-shadow:0 0 0 3px var(--surface),0 0 0 5px var(--brand)}
+.lines{display:flex;flex-direction:column;gap:6px}
+.lines div{display:flex;justify-content:space-between;gap:12px;font-variant-numeric:tabular-nums}
+.lines div:last-child{border-top:1.5px dashed var(--line);padding-top:8px;font-weight:700;font-size:1.1rem}
+.group{display:flex;flex-direction:column;gap:10px}
+
+.field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.field label{font-weight:600;font-size:.9rem}
+input,select,textarea{width:100%;min-height:48px;border:1.5px solid var(--line);border-radius:14px;padding:0 14px;background:var(--bg);color:var(--ink);font:inherit;min-width:0}
+textarea{padding:12px 14px;min-height:130px;line-height:1.45;resize:vertical}
+input[type="checkbox"]{width:24px;min-height:24px;height:24px}
+input[type="color"]{padding:4px;min-height:44px}
+.check{display:flex;align-items:center;gap:10px}
+.checklist{margin:0;padding-left:1.1rem;display:flex;flex-direction:column;gap:8px}
+.rowcard{border:1px solid var(--line);border-radius:16px;padding:12px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;background:var(--bg)}
+.rowcard .full{grid-column:1/-1}
+.pill{display:inline-block;padding:3px 10px;border-radius:999px;background:var(--surface2);font-size:.78rem;font-weight:600}
+.avatar{width:64px;height:64px;border-radius:20px;background:var(--lilac);color:var(--lilac-ink);display:grid;place-items:center;font:700 1.4rem var(--display);flex:none}
+
+nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--surface);border-top:1px solid var(--line);padding:6px max(8px,env(safe-area-inset-right,0px)) calc(6px + env(safe-area-inset-bottom,0px)) max(8px,env(safe-area-inset-left,0px))}
+nav.tabs .in{max-width:560px;margin:0 auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+.tab{min-height:58px;border:0;background:none;color:var(--muted);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font:600 .72rem var(--body);cursor:pointer;border-radius:14px;padding:4px 2px}
+.tab[aria-current="page"]{color:var(--brand);background:var(--surface2)}
+#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(86px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:40;width:max-content;max-width:calc(100% - 32px);font-size:.92rem;text-align:center}
+#toast.show{opacity:1}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="app" id="app"></div>
+<div id="toast" role="status"></div>
+<script type="application/json" id="cfg">{"rev":4,"pin":"1234","clinic":{"name":"Nayan Jyoti Netra Parikshan Kendra","nameHi":"नयन ज्योति नेत्र परीक्षण केंद्र","doctor":"Dr. Vivek Tiwari","doctorHi":"डॉ. विवेक तिवारी","phone":"8077182828","phone2":"8923908164","whatsapp":"","address":"Kakor Tiraha, Auraiya, Uttar Pradesh 206244","addressHi":"ककोर तिराहा, औरैया, उत्तर प्रदेश 206244","timings":"Mon–Sat, 10:00 AM – 7:00 PM","timingsHi":"सोम–शनि, सुबह 10:00 – शाम 7:00"},"prices":{"frameBase":300,"lensBase":300,"add":{"bifocal":250,"progressive":450,"thin":300,"antiglare":200,"bluecut":300,"photochromic":400,"uv":100,"tr90":50,"half":0,"rimless":0},"repairs":[{"id":"r1","en":"Nose pad change","hi":"नोज़ पैड बदलना","price":30},{"id":"r2","en":"Screw tightening or change","hi":"स्क्रू कसना या बदलना","price":20},{"id":"r3","en":"Frame straightening","hi":"मुड़ा फ्रेम सीधा करना","price":30},{"id":"r4","en":"Broken arm (temple) fix","hi":"टूटी डंडी की मरम्मत","price":100},{"id":"r5","en":"Hinge repair","hi":"कब्ज़े की मरम्मत","price":80},{"id":"r6","en":"Metal frame soldering","hi":"मेटल फ्रेम जोड़ना","price":100}]},"services":[{"id":"test","icon":"eye","tone":"sun","en":"Eye test","hi":"आँखों की जाँच","d":"Vision check, power measurement and a prescription for your spectacles.","dh":"नज़र की जाँच, नंबर की माप और चश्मे के लिए पर्चा।"},{"id":"cataract","icon":"eye","tone":"lilac","en":"Cataract consultation","hi":"मोतियाबिंद परामर्श","d":"Get checked for cataract, understand your options and get guidance on surgery from Dr. Tiwari.","dh":"मोतियाबिंद की जाँच, विकल्पों की जानकारी और ऑपरेशन के बारे में डॉ. तिवारी से सलाह।"},{"id":"treat","icon":"drop","tone":"mint","en":"Eye disease treatment","hi":"आँखों की बीमारी का इलाज","d":"Red eye, pain, watering, itching, infection, dry eye and other eye problems.","dh":"आँख लाल होना, दर्द, पानी आना, खुजली, संक्रमण, ड्राई आई और अन्य परेशानियाँ।"},{"id":"kids","icon":"smile","tone":"peach","en":"Kids eye care","hi":"बच्चों की आँखों की देखभाल","d":"Eye checks for children and help choosing a comfortable frame.","dh":"बच्चों की आँखों की जाँच और सही फ्रेम चुनने में मदद।"},{"id":"glasses","icon":"glasses","tone":"sun","en":"Spectacles and lenses","hi":"चश्मे और लेंस","d":"Pick your frame, lens type and coatings. Build your own pair in the Eyewear tab.","dh":"फ्रेम, लेंस और कोटिंग खुद चुनें। चश्मे वाले टैब में अपनी जोड़ी बनाएँ।"},{"id":"repair","icon":"wrench","tone":"lilac","en":"Spectacle repair","hi":"चश्मे की मरम्मत","d":"Nose pads, screws, hinges, bent frames and broken arms.","dh":"नोज़ पैड, स्क्रू, कब्ज़े, मुड़े फ्रेम और टूटी डंडी।"}],"frames":[{"id":"f1","name":"Retro Round","shape":"round","type":"full","mat":"metal","color":"#C9A24A","price":300},{"id":"f2","name":"City Square","shape":"square","type":"full","mat":"plastic","color":"#1A1A1A","price":300},{"id":"f3","name":"Office Slim","shape":"rect","type":"half","mat":"metal","color":"#A9B4BE","price":300},{"id":"f4","name":"Cat Eye Chic","shape":"cateye","type":"full","mat":"plastic","color":"#C2313D","price":300},{"id":"f5","name":"Sky Aviator","shape":"aviator","type":"full","mat":"metal","color":"#C9A24A","price":300},{"id":"f6","name":"Hex Edge","shape":"hexa","type":"full","mat":"plastic","color":"#1F3A6B","price":300},{"id":"f7","name":"Air Rimless","shape":"round","type":"rimless","mat":"metal","color":"#A9B4BE","price":300},{"id":"f8","name":"Kids Flex","shape":"round","type":"full","mat":"tr90","color":"#0A8F8F","price":300,"kids":true},{"id":"f9","name":"Pilot Silver","shape":"aviator","type":"full","mat":"metal","color":"#A9B4BE","price":300},{"id":"f10","name":"Tortoise Round","shape":"round","type":"full","mat":"plastic","color":"#8A4B2A","price":300},{"id":"f11","name":"Crystal Hex","shape":"hexa","type":"full","mat":"plastic","color":"#BFD7E6","price":300},{"id":"f12","name":"Rose Cat","shape":"cateye","type":"full","mat":"plastic","color":"#E58BA0","price":300}]}</script>
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)};
+var esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+var ls={get:function(k){try{return localStorage.getItem(k)}catch(e){return null}},set:function(k,v){try{localStorage.setItem(k,v)}catch(e){}},del:function(k){try{localStorage.removeItem(k)}catch(e){}}};
+var rupee=function(n){return '₹'+Number(n||0).toLocaleString('en-IN')};
+var clone=function(o){return JSON.parse(JSON.stringify(o))};
+
+var base=JSON.parse($('#cfg').textContent);
+var S=clone(base);
+try{var d=JSON.parse(ls.get('njnpk.draft')||'null');if(d&&d.rev===base.rev)S=d}catch(e){}
+var lang=ls.get('njnpk.lang')==='hi'?'hi':'en';
+var theme=ls.get('njnpk.theme')||'';
+if(theme)document.documentElement.setAttribute('data-theme',theme);
+var L=function(en,hi){return lang==='hi'&&hi?hi:en};
+var E=function(en,hi){return esc(L(en,hi))};
+var lbl=function(a){return lang==='hi'?a[1]:a[0]};
+var persist=function(){ls.set('njnpk.draft',JSON.stringify(S))};
+
+var TABS=['home','care','eyewear','book','about'];
+var ui={prob:'',tab:'home',seg:'frames',filter:'all',admin:false,atab:'contact',confirm:'',
+  me:{name:'',phone:'',note:''},book:{svc:'',date:'',slot:''},
+  cz:{shape:'round',type:'full',mat:'plastic',color:'#1A1A1A',size:'M',lens:'single',thin:false,coats:[],base:null}};
+var h0=location.hash.slice(1);if(TABS.indexOf(h0)>-1)ui.tab=h0;
+
+var SHAPE={
+ round:{n:['Round','गोल'],p:'M-42 0a42 42 0 1 0 84 0a42 42 0 1 0 -84 0Z'},
+ square:{n:['Square','चौकोर'],p:'M-28 -38H28Q44 -38 44 -22V22Q44 38 28 38H-28Q-44 38 -44 22V-22Q-44 -38 -28 -38Z'},
+ rect:{n:['Rectangle','आयताकार'],p:'M-37 -30H37Q47 -30 47 -20V20Q47 30 37 30H-37Q-47 30 -47 20V-20Q-47 -30 -37 -30Z'},
+ cateye:{n:['Cat-eye','कैट-आई'],p:'M-46 -30Q-20 -42 20 -36Q46 -30 44 -4Q40 30 6 34Q-30 36 -44 12Q-50 -8 -46 -30Z'},
+ aviator:{n:['Aviator','एविएटर'],p:'M-44 -30Q0 -40 44 -30Q50 10 22 32Q-4 44 -30 28Q-52 8 -44 -30Z'},
+ hexa:{n:['Hexagon','षट्कोण'],p:'M-26 -38L26 -38L46 0L26 38L-26 38L-46 0Z'}};
+var TYPE={full:['Full rim','पूरा फ्रेम'],half:['Half rim','आधा फ्रेम'],rimless:['Rimless','रिमलेस']};
+var MAT={plastic:['Plastic','प्लास्टिक'],metal:['Metal','मेटल'],tr90:['Flexible TR90','लचीला TR90']};
+var COLORS=[['#1A1A1A',['Black','काला']],['#8A4B2A',['Tortoise','भूरा टॉर्टोइज़']],['#1F3A6B',['Navy','नेवी']],['#C2313D',['Red','लाल']],['#0A8F8F',['Teal','टील']],['#C9A24A',['Gold','सुनहरा']],['#A9B4BE',['Silver','चाँदी']],['#E58BA0',['Rose','गुलाबी']],['#BFD7E6',['Crystal','क्रिस्टल']]];
+var SIZES=[['S',['Small','छोटा']],['M',['Medium','मध्यम']],['L',['Large','बड़ा']]];
+var LENS=[['single',['Single vision','सिंगल विज़न']],['bifocal',['Bifocal','बाइफोकल']],['progressive',['Progressive','प्रोग्रेसिव']]];
+var COATS=['antiglare','bluecut','photochromic','uv'];
+var ADD={bifocal:['Bifocal lens','बाइफोकल लेंस'],progressive:['Progressive lens','प्रोग्रेसिव लेंस'],thin:['Thin lens (high-index)','पतला लेंस (हाई-इंडेक्स)'],antiglare:['Anti-glare coating','एंटी-ग्लेयर कोटिंग'],bluecut:['Blue-cut coating','ब्लू-कट कोटिंग'],photochromic:['Photochromic (darkens in sun)','फोटोक्रोमिक (धूप में गहरा)'],uv:['UV protection','यूवी सुरक्षा'],tr90:['Flexible TR90 frame','लचीला TR90 फ्रेम'],half:['Half-rim frame','आधा फ्रेम'],rimless:['Rimless frame','रिमलेस फ्रेम']};
+var ICONS={
+ home:'M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10',
+ eye:'M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12zM12 15a3 3 0 100-6 3 3 0 000 6z',
+ glasses:'M2 15a4 4 0 108 0 4 4 0 10-8 0M14 15a4 4 0 108 0 4 4 0 10-8 0M10 14.5c1.3-1 2.7-1 4 0M2 15L4 7M22 15l-2-8',
+ calendar:'M4 6h16v14H4zM4 10h16M8 3v4M16 3v4',
+ info:'M12 22a10 10 0 100-20 10 10 0 000 20zM12 11v6M12 7.5v.5',
+ wrench:'M15 4a5 5 0 00-4.6 7L3 18.5V21h2.5l7.5-7.4A5 5 0 0020 9l-3 3-3-1-1-3 3-3z',
+ phone:'M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z',
+ chat:'M4 5h16v11H9l-5 4z',
+ pin:'M12 22s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12zM12 12.5a2.5 2.5 0 100-5 2.5 2.5 0 000 5z',
+ clock:'M12 22a10 10 0 100-20 10 10 0 000 20zM12 6v6l4 2',
+ sun:'M12 16a4 4 0 100-8 4 4 0 000 8zM12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5',
+ moon:'M20 14.5A8 8 0 019.5 4 8 8 0 1020 14.5z',
+ copy:'M9 9h11v11H9zM5 15H4V4h11v1',
+ plus:'M12 5v14M5 12h14',
+ trash:'M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13',
+ lock:'M6 11h12v9H6zM8 11V8a4 4 0 118 0v3',
+ drop:'M12 3s6 6.5 6 11a6 6 0 11-12 0c0-4.5 6-11 6-11z',
+ smile:'M12 22a10 10 0 100-20 10 10 0 000 20zM8 14s1.5 2 4 2 4-2 4-2M9 9.5v.5M15 9.5v.5',
+ arrow:'M5 12h14M13 6l6 6-6 6',
+ alert:'M12 3l10 18H2zM12 10v5M12 18v.5',
+ cloud:'M7 18a4 4 0 010-8 5 5 0 019.6-1A4.5 4.5 0 0117 18z',
+ up:'M12 19V5M6 11l6-6 6 6',
+ screen:'M3 5h18v11H3zM8 20h8M12 16v4'};
+var ic=function(n){return '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="'+(ICONS[n]||ICONS.eye)+'"/></svg>'};
+
+var digits=function(s){return String(s||'').replace(/\D/g,'')};
+var intl=function(s){var d=digits(s);if(!d)return '';if(d.length===10)return '91'+d;if(d.length===11&&d.charAt(0)==='0')return '91'+d.slice(1);return d};
+var phoneShow=function(s){var d=digits(s);return d.length===10?'+91 '+d.slice(0,5)+' '+d.slice(5):s};
+var waNum=function(){return intl(S.clinic.whatsapp||S.clinic.phone)};
+var waLink=function(t){var n=waNum();return n?'https://wa.me/'+n+'?text='+encodeURIComponent(t):''};
+var mapLink=function(){return 'https://www.google.com/maps/search/?api=1&query=26.554143,79.558408'};
+var toast=function(m){var el=$('#toast');el.textContent=m;el.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(function(){el.classList.remove('show')},2600)};
+
+/* ---------- glasses drawing ---------- */
+var gid=0;
+function shade(h,p){var n=parseInt(String(h).replace('#',''),16);if(isNaN(n))return '#888';var t=p<0?0:255,q=Math.abs(p),m=function(c){return Math.round((t-c)*q+c)};return 'rgb('+m(n>>16&255)+','+m(n>>8&255)+','+m(n&255)+')'}
+function glasses(o){
+  var id='gl'+(++gid),sh=SHAPE[o.shape]||SHAPE.round,col=o.color||'#1A1A1A',coats=o.coats||[];
+  var photo=coats.indexOf('photochromic')>-1,blue=coats.indexOf('bluecut')>-1,ar=coats.indexOf('antiglare')>-1;
+  var metal=o.mat==='metal',sc=o.size==='S'?.9:o.size==='L'?1.1:1;
+  var rim=o.type==='rimless'?1.6:(metal?3.4:7.5),hi=shade(col,.5),lo=shade(col,-.4);
+  var t1=photo?'rgba(28,36,48,.72)':blue?'rgba(110,140,255,.34)':'rgba(190,226,246,.32)';
+  var t2=photo?'rgba(28,36,48,.46)':blue?'rgba(160,120,255,.20)':'rgba(120,180,215,.16)';
+  function lens(cx){
+    var f=cx<150?1:-1,k=id+'c'+cx;
+    var q='<g transform="translate('+cx+' 60) scale('+f+' 1)"><clipPath id="'+k+'"><path d="'+sh.p+'"/></clipPath>';
+    q+='<path d="'+sh.p+'" fill="url(#'+id+'ln)"/><g clip-path="url(#'+k+')">';
+    if(ar)q+='<rect x="-60" y="-50" width="120" height="100" fill="url(#'+id+'ar)"/>';
+    if(o.lens==='progressive')q+='<rect x="-60" y="-4" width="120" height="60" fill="url(#'+id+'pg)"/>';
+    if(o.lens==='bifocal')q+='<rect x="-60" y="14" width="120" height="50" fill="rgba(255,255,255,.16)"/><path d="M-60 14H60" stroke="rgba(255,255,255,.8)" stroke-width="1.4"/>';
+    q+='<path d="M-32 -18L-14 -31" stroke="#fff" stroke-opacity=".75" stroke-width="4.5" stroke-linecap="round"/><path d="M-24 -4L-17 -9" stroke="#fff" stroke-opacity=".45" stroke-width="2.6" stroke-linecap="round"/></g>';
+    if(o.type==='rimless'){q+='<path d="'+sh.p+'" fill="none" stroke="'+col+'" stroke-width="1.6" stroke-opacity=".9"/>'}
+    else if(o.type==='half'){q+='<clipPath id="'+k+'h"><rect x="-60" y="-60" width="120" height="62"/></clipPath><path d="'+sh.p+'" fill="none" stroke="url(#'+id+'rm)" stroke-width="'+rim+'" stroke-linejoin="round" clip-path="url(#'+k+'h)"/><path d="'+sh.p+'" fill="none" stroke="'+col+'" stroke-width="1" stroke-opacity=".6"/>'}
+    else{q+='<path d="'+sh.p+'" fill="none" stroke="url(#'+id+'rm)" stroke-width="'+rim+'" stroke-linejoin="round"/><path d="'+sh.p+'" fill="none" stroke="#fff" stroke-opacity="'+(metal?'.35':'.18')+'" stroke-width="'+(rim>5?1.2:.8)+'" transform="scale(.985)"/>'}
+    return q+'</g>';
+  }
+  var aw=metal?2.6:6,arm='fill="none" stroke-linecap="round"';
+  var bridge=(o.shape==='aviator'&&metal)
+    ?'<path d="M122 50Q150 36 178 50" '+arm+' stroke="'+col+'" stroke-width="2.4"/><path d="M125 64Q150 54 175 64" '+arm+' stroke="'+col+'" stroke-width="2.2"/>'
+    :'<path d="M123 56Q150 40 177 56" '+arm+' stroke="'+col+'" stroke-width="'+(metal?2.8:rim*1.05)+'"/>';
+  var pads=(metal&&o.type!=='rimless')?'<path d="M125 68L130 80M175 68L170 80" '+arm+' stroke="'+col+'" stroke-width="1.6"/><ellipse cx="130" cy="82" rx="2.8" ry="5.5" fill="rgba(255,255,255,.6)" stroke="'+col+'" stroke-width=".8"/><ellipse cx="170" cy="82" rx="2.8" ry="5.5" fill="rgba(255,255,255,.6)" stroke="'+col+'" stroke-width=".8"/>':'';
+  return '<svg class="gl" viewBox="0 0 300 126" role="img" aria-label="'+esc(lbl(sh.n))+'">'+
+   '<defs><radialGradient id="'+id+'sh"><stop offset="0" stop-color="#000" stop-opacity=".28"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>'+
+   '<linearGradient id="'+id+'rm" gradientUnits="userSpaceOnUse" x1="0" y1="-44" x2="0" y2="44"><stop offset="0" stop-color="'+hi+'"/><stop offset=".45" stop-color="'+col+'"/><stop offset="1" stop-color="'+lo+'"/></linearGradient>'+
+   '<linearGradient id="'+id+'ln" gradientUnits="userSpaceOnUse" x1="0" y1="-40" x2="0" y2="40"><stop offset="0" stop-color="'+t1.replace(/[\d.]+\)$/,'')+(photo?'.78)':'.46)')+'"/><stop offset="1" stop-color="'+t2+'"/></linearGradient>'+
+   '<linearGradient id="'+id+'ar" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7CFFC8" stop-opacity=".3"/><stop offset="1" stop-color="#B58CFF" stop-opacity=".34"/></linearGradient>'+
+   '<linearGradient id="'+id+'pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".38"/></linearGradient></defs>'+
+   '<ellipse cx="150" cy="116" rx="108" ry="5.5" fill="url(#'+id+'sh)"/>'+
+   '<g transform="translate(150 60) scale('+sc+') translate(-150 -60)">'+
+   '<path d="M36 55L10 50" '+arm+' stroke="'+lo+'" stroke-width="'+(aw+1.6)+'"/><path d="M36 55L10 50" '+arm+' stroke="'+col+'" stroke-width="'+aw+'"/>'+
+   '<path d="M264 55L290 50" '+arm+' stroke="'+lo+'" stroke-width="'+(aw+1.6)+'"/><path d="M264 55L290 50" '+arm+' stroke="'+col+'" stroke-width="'+aw+'"/>'+
+   bridge+lens(80)+lens(220)+pads+
+   '<circle cx="37" cy="55" r="2.6" fill="'+hi+'" stroke="'+lo+'" stroke-width=".8"/><circle cx="263" cy="55" r="2.6" fill="'+hi+'" stroke="'+lo+'" stroke-width=".8"/></g></svg>';
+}
+function shapeIcon(k){return '<svg viewBox="-52 -44 104 88" aria-hidden="true"><path d="'+SHAPE[k].p+'"/></svg>'}
+
+/* ---------- pricing for the customizer ---------- */
+function czLines(){
+  var P=S.prices,c=ui.cz,A=P.add,out=[];
+  out.push([L('Frame','फ्रेम'),c.base!=null?c.base:P.frameBase]);
+  out.push([L('Lens','लेंस'),P.lensBase]);
+  var add=function(k){out.push([lbl(ADD[k]),Number(A[k])||0])};
+  if(c.lens==='bifocal')add('bifocal');
+  if(c.lens==='progressive')add('progressive');
+  if(c.thin)add('thin');
+  COATS.forEach(function(k){if(c.coats.indexOf(k)>-1)add(k)});
+  if(c.mat==='tr90')add('tr90');
+  if(c.type==='half')add('half');
+  if(c.type==='rimless')add('rimless');
+  return out;
+}
+var czTotal=function(){return czLines().reduce(function(a,l){return a+l[1]},0)};
+function czText(){
+  var c=ui.cz,lens=(LENS.filter(function(x){return x[0]===c.lens})[0]||LENS[0])[1][0];
+  var col=(COLORS.filter(function(x){return x[0]===c.color})[0]||['',['Custom']])[1][0];
+  var sz=(SIZES.filter(function(x){return x[0]===c.size})[0]||SIZES[1])[1][0];
+  var l=['Hello '+S.clinic.name+',','I would like to order spectacles:',
+   '- Frame: '+SHAPE[c.shape].n[0]+', '+TYPE[c.type][0]+', '+MAT[c.mat][0]+', '+col+', '+sz,
+   '- Lens: '+lens+(c.thin?', thin (high-index)':', standard')+(c.coats.length?', '+c.coats.map(function(k){return ADD[k][0]}).join(', '):''),
+   'Estimated price: '+rupee(czTotal())];
+  if(ui.me.name)l.push('Name: '+ui.me.name);
+  if(ui.me.phone)l.push('Phone: '+ui.me.phone);
+  if(ui.me.note)l.push('Notes: '+ui.me.note);
+  return l.join('\n');
+}
+function bookText(){
+  var b=ui.book,svc=S.services.filter(function(s){return s.id===b.svc})[0];
+  var l=['Hello '+S.clinic.name+',','I would like to book a visit.','Service: '+(svc?svc.en:'Not sure yet')];
+  if(b.date){var p=b.date.split('-');l.push('Date: '+new Date(+p[0],+p[1]-1,+p[2]).toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short'}))}
+  if(b.slot)l.push('Time: '+b.slot);
+  if(ui.me.name)l.push('Name: '+ui.me.name);
+  if(ui.me.phone)l.push('Phone: '+ui.me.phone);
+  if(ui.me.note)l.push('Notes: '+ui.me.note);
+  return l.join('\n');
+}
+function updateMsg(){
+  var el=$('#msg');if(!el)return;
+  el.value=ui.tab==='book'?bookText():czText();
+  var a=$('#waBtn');if(a&&a.tagName==='A')a.href=waLink(el.value);
+}
+
+/* ---------- problems ---------- */
+var PROBS=[
+ {id:'far',icon:'eye',svc:'test',en:'Far things look blurry',hi:'दूर की चीज़ें धुँधली दिखती हैं',
+  why:['This is often short-sightedness (myopia). Near things are clear, far things are not. It is very common and spectacles correct it.','अक्सर यह दूर की नज़र कमज़ोर होना (मायोपिया) होता है। पास साफ़ दिखता है, दूर नहीं। यह बहुत आम है और चश्मे से ठीक होता है।'],
+  todo:[['Get an eye test to find your exact number.','आँखों की जाँच कराकर अपना सही नंबर पता करें।'],['Choose a frame and lens. Anti-glare helps with night driving.','फ्रेम और लेंस चुनें। रात में गाड़ी चलाने के लिए एंटी-ग्लेयर अच्छा रहता है।'],['Repeat the test once a year.','हर साल जाँच दोहराएँ।']],
+  preset:{lens:'single',coats:['antiglare']}},
+ {id:'near',icon:'glasses',svc:'test',en:'Small print is hard to read',hi:'छोटे अक्षर पढ़ने में दिक्कत',
+  why:['After about 40, the eye finds it harder to focus up close (presbyopia). Holding the phone or paper far away is a common sign.','लगभग 40 की उम्र के बाद आँख को पास का देखने में मुश्किल होती है (प्रेसबायोपिया)। फ़ोन या कागज़ दूर पकड़ना इसकी आम निशानी है।'],
+  todo:[['Get an eye test to check your near and far numbers.','पास और दूर का नंबर जाँच करवाएँ।'],['Progressive lenses give far, middle and near vision in one pair, with no visible line.','प्रोग्रेसिव लेंस एक ही चश्मे में दूर, बीच और पास का साफ़ दिखाते हैं, बिना लाइन के।'],['Bifocal lenses cost less and have a visible line.','बाइफोकल लेंस सस्ते हैं और उनमें लाइन दिखती है।']],
+  preset:{lens:'progressive',coats:['antiglare']}},
+ {id:'screen',icon:'screen',svc:'test',en:'Headache or tired eyes from screens',hi:'स्क्रीन से सिरदर्द या थकी आँखें',
+  why:['Long hours on a phone or computer strain the eyes. A small power that has not been corrected can also cause headaches.','फ़ोन या कंप्यूटर पर ज़्यादा देर रहने से आँखें थकती हैं। बिना सुधारा छोटा नंबर भी सिरदर्द कर सकता है।'],
+  todo:[['Get an eye test to rule out a power problem.','पहले जाँच कराएँ ताकि नंबर की समस्या पता चले।'],['Blue-cut and anti-glare lenses make long screen work more comfortable.','ब्लू-कट और एंटी-ग्लेयर लेंस से स्क्रीन पर काम आरामदायक होता है।'],['Every 20 minutes, look at something 20 feet away for 20 seconds, and blink often.','हर 20 मिनट में 20 सेकंड के लिए 20 फ़ीट दूर देखें और पलकें झपकाते रहें।']],
+  preset:{lens:'single',coats:['bluecut','antiglare']}},
+ {id:'red',icon:'drop',svc:'treat',en:'Red, watering or itchy eyes',hi:'आँख लाल, पानी या खुजली',
+  why:['This can be an infection, allergy or dry eye. The cause decides the treatment, so it needs an examination.','यह संक्रमण, एलर्जी या ड्राई आई हो सकता है। इलाज कारण पर निर्भर करता है, इसलिए जाँच ज़रूरी है।'],
+  todo:[['Do not rub your eyes. Wash your hands often.','आँखें न मसलें। हाथ बार-बार धोएँ।'],['Do not put in drops from a shop without advice. Some can make things worse.','बिना सलाह दुकान से ड्रॉप न डालें। कुछ ड्रॉप नुकसान कर सकते हैं।'],['Book a check-up with Dr. Tiwari.','डॉ. तिवारी से जाँच के लिए समय लें।']],preset:null},
+ {id:'cataract',icon:'cloud',svc:'cataract',en:'Cloudy vision or glare at night',hi:'धुँधला दिखना या रात में चुभती रोशनी',
+  why:['These can be signs of cataract, when the lens inside the eye slowly turns cloudy. It is common with age and can be treated with surgery.','ये मोतियाबिंद के लक्षण हो सकते हैं, जिसमें आँख का अंदरूनी लेंस धीरे-धीरे धुँधला हो जाता है। यह उम्र के साथ आम है और ऑपरेशन से इलाज होता है।'],
+  todo:[['Book a cataract consultation. The doctor checks your eyes and explains if surgery is needed and when.','मोतियाबिंद परामर्श बुक करें। डॉक्टर जाँचकर बताएँगे कि ऑपरेशन की ज़रूरत है या नहीं और कब।'],['Bring your old glasses and any reports.','पुराना चश्मा और रिपोर्ट साथ लाएँ।'],['Bring a family member who can help you decide.','परिवार के किसी सदस्य को साथ लाएँ जो फ़ैसले में मदद कर सके।']],preset:null},
+ {id:'kids',icon:'smile',svc:'kids',en:'My child squints or sits close to TV',hi:'बच्चा आँखें सिकोड़ता है या TV के पास बैठता है',
+  why:['Children rarely say they cannot see well. Early checks help school work and prevent a weak (lazy) eye.','बच्चे कम ही बताते हैं कि उन्हें ठीक दिखता नहीं। जल्दी जाँच से पढ़ाई में मदद मिलती है और कमज़ोर (आलसी) आँख से बचाव होता है।'],
+  todo:[['Bring your child for an eye test.','बच्चे की आँखों की जाँच कराएँ।'],['Flexible TR90 kids frames are light and hard to break.','लचीले TR90 बच्चों के फ्रेम हल्के होते हैं और जल्दी नहीं टूटते।'],['Check again every 6 to 12 months.','हर 6 से 12 महीने में दोबारा जाँच कराएँ।']],
+  preset:{mat:'tr90',size:'S',shape:'round',color:'#0A8F8F',lens:'single'}},
+ {id:'sun',icon:'sun',svc:'glasses',en:'Bright light and sun bother me',hi:'तेज़ रोशनी और धूप से परेशानी',
+  why:['Strong light and UV tire the eyes. Photochromic lenses darken in the sun and stay clear indoors, so one pair does both jobs.','तेज़ रोशनी और यूवी से आँखें थकती हैं। फोटोक्रोमिक लेंस धूप में गहरे हो जाते हैं और अंदर साफ़ रहते हैं, यानी एक ही चश्मा दोनों काम करता है।'],
+  todo:[['Choose photochromic lenses with UV protection.','यूवी सुरक्षा वाले फोटोक्रोमिक लेंस चुनें।'],['Wear a cap or sunglasses on bright days.','तेज़ धूप में टोपी या धूप का चश्मा पहनें।'],['If light hurts a lot or your eyes are red, get them checked.','अगर रोशनी बहुत चुभे या आँख लाल हो तो जाँच कराएँ।']],
+  preset:{lens:'single',coats:['photochromic','uv']}},
+ {id:'broken',icon:'wrench',svc:'repair',en:'My spectacles are broken or loose',hi:'मेरा चश्मा टूटा या ढीला है',
+  why:['Loose screws, nose pads, bent frames and broken arms can usually be repaired.','ढीले स्क्रू, नोज़ पैड, मुड़े फ्रेम और टूटी डंडी की आमतौर पर मरम्मत हो जाती है।'],
+  todo:[['Bring the spectacles to the clinic.','चश्मा क्लिनिक लेकर आएँ।'],['We tell you the cost before we start.','काम शुरू करने से पहले खर्च बता दिया जाता है।'],['Keep all the pieces if something fell off.','कोई हिस्सा गिर गया हो तो सब टुकड़े संभालकर लाएँ।']],preset:null},
+ {id:'pain',icon:'alert',svc:'treat',urgent:true,en:'Eye pain, injury or sudden loss of vision',hi:'आँख में दर्द, चोट या अचानक दिखना बंद',
+  why:['These need a doctor quickly. Please do not wait for an appointment.','इनमें जल्दी डॉक्टर को दिखाना ज़रूरी है। अपॉइंटमेंट का इंतज़ार न करें।'],
+  todo:[['Call the clinic now, or go to the nearest hospital.','अभी क्लिनिक को फ़ोन करें या नज़दीकी अस्पताल जाएँ।'],['Do not rub or press the eye. Do not use home remedies.','आँख को न मसलें, न दबाएँ। घरेलू उपाय न करें।'],['For a chemical splash, rinse with clean water for 15 minutes while you travel.','केमिकल जाने पर रास्ते में 15 मिनट तक साफ़ पानी से धोते रहें।']],preset:null}
+];
+function probSection(){
+  return '<section class="group"><h2>'+E("What's troubling you?",'आपको क्या परेशानी है?')+'</h2><p class="muted small">'+E('Tap the one that sounds like you. We explain it simply and show what to do next.','जो आपकी परेशानी जैसी लगे उसे दबाएँ। हम आसान भाषा में बताएँगे कि आगे क्या करना है।')+'</p><div class="probs">'+
+   PROBS.map(function(p){return '<button class="prob'+(p.urgent?' urgent':'')+'" data-act="prob" data-a="'+p.id+'"><span class="ib">'+ic(p.icon)+'</span>'+E(p.en,p.hi)+'</button>'}).join('')+'</div></section>';
+}
+function viewProb(){
+  var p=PROBS.filter(function(x){return x.id===ui.prob})[0];
+  if(!p){ui.prob='';return ''}
+  var svc=S.services.filter(function(x){return x.id===p.svc})[0];
+  var prim=p.svc==='repair'
+    ?'<button class="btn pop" data-act="svc" data-a="repair">'+ic('wrench')+E('See repair options','मरम्मत देखें')+'</button>'
+    :'<button class="btn pop" data-act="bookfor" data-a="'+p.svc+'">'+ic('calendar')+E('Book','बुक करें')+': '+esc(svc?L(svc.en,svc.hi):'')+'</button>';
+  var second=p.preset?'<button class="btn brand" data-act="preset" data-a="'+p.id+'">'+ic('glasses')+E('See suggested glasses','सुझाया गया चश्मा देखें')+'</button>':'';
+  var call='';[S.clinic.phone,S.clinic.phone2].forEach(function(q){var m=intl(q);if(m)call+='<a class="btn ghost" href="tel:+'+m+'">'+ic('phone')+E('Call','कॉल करें')+' '+esc(digits(q).slice(-10))+'</a>'});
+  return '<div class="row"><button class="btn soft sm" data-act="probback">← '+E('All problems','सभी परेशानियाँ')+'</button></div>'+
+   '<h2>'+E(p.en,p.hi)+'</h2>'+
+   (p.urgent?'<section class="card warn"><h3>'+ic('alert')+' '+E('Please see a doctor now','कृपया अभी डॉक्टर को दिखाएँ')+'</h3><div class="row">'+call+'<a class="btn solid" href="'+esc(mapLink())+'" target="_blank" rel="noopener">'+ic('pin')+E('Directions','रास्ता देखें')+'</a></div></section>':'')+
+   '<section class="card"><h3>'+E('What it may be','यह क्या हो सकता है')+'</h3><p>'+E(p.why[0],p.why[1])+'</p></section>'+
+   '<section class="card"><h3>'+E('What to do','क्या करें')+'</h3><ol class="steps">'+p.todo.map(function(t){return '<li><span>'+E(t[0],t[1])+'</span></li>'}).join('')+'</ol></section>'+
+   '<section class="card"><div class="row">'+prim+second+(p.urgent?'':call)+'</div>'+
+   '<p class="muted small">'+E('This is general guidance, not a diagnosis. Dr. Tiwari will examine you and advise.','यह सामान्य जानकारी है, जाँच का विकल्प नहीं। डॉ. तिवारी आपकी जाँच करके सलाह देंगे।')+'</p></section>';
+}
+function photoField(f,i){
+  var u=safeImg(f.img);
+  return '<div class="full field"><label for="a_f'+i+'img">'+E('Photo of this frame','इस फ्रेम की फ़ोटो')+'</label>'+(u?'<img class="photo" src="'+esc(u)+'" alt="'+esc(f.name)+'">':'')+
+   '<input id="a_f'+i+'img" type="file" accept="image/*" data-upload="'+i+'">'+(u?'<button class="btn soft sm" data-act="rmimg" data-a="'+i+'">'+E('Remove photo','फ़ोटो हटाएँ')+'</button>':'')+'</div>';
+}
+function safeImg(u){u=String(u||'');return (u.indexOf('data:image/')===0||u.indexOf('images/')===0||u.indexOf('https://')===0)?u:''}
+
+/* ---------- views ---------- */
+function header(){
+  var c=S.clinic;
+  return '<header class="top"><div class="brand"><span class="mark">'+ic('eye')+'</span><div><b>'+E('Nayan Jyoti','नयन ज्योति')+'</b><small>'+E('Netra Parikshan Kendra','नेत्र परीक्षण केंद्र')+'</small></div></div>'+
+   '<div class="tools"><button class="iconbtn" data-act="lang" aria-label="Language">'+(lang==='hi'?'EN':'हिं')+'</button>'+
+   '<button class="iconbtn" data-act="theme" aria-label="Theme">'+ic(isDark()?'sun':'moon')+'</button></div></header>';
+}
+function isDark(){var t=document.documentElement.getAttribute('data-theme');if(t)return t==='dark';return window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches}
+function tabbar(){
+  var T=[['home','home','Home','होम'],['care','eye','Eye care','इलाज'],['eyewear','glasses','Eyewear','चश्मे'],['book','calendar','Book','बुकिंग'],['about','info','About','जानकारी']];
+  return '<nav class="tabs" aria-label="Main"><div class="in">'+T.map(function(t){
+    return '<button class="tab" data-act="tab" data-a="'+t[0]+'"'+(ui.tab===t[0]?' aria-current="page"':'')+'>'+ic(t[1])+'<span>'+E(t[2],t[3])+'</span></button>'}).join('')+'</div></nav>';
+}
+function contactBtns(){
+  var c=S.clinic,s='';
+  [c.phone,c.phone2].forEach(function(p){var n=intl(p);if(n)s+='<a class="btn ghost" href="tel:+'+n+'">'+ic('phone')+E('Call','कॉल')+' '+esc(digits(p).slice(-10))+'</a>'});
+  var w=waLink('Hello '+c.name+', I have a question.');
+  if(w)s+='<a class="btn ghost" href="'+esc(w)+'" target="_blank" rel="noopener">'+ic('chat')+'WhatsApp</a>';
+  return s;
+}
+function viewHome(){
+  var c=S.clinic,P=S.prices,tones=['sun','lilac','mint','peach'];
+  var tiles=S.services.slice(0,6).map(function(s,i){
+    return '<button class="tile t-'+esc(s.tone||tones[i%4])+'" data-act="svc" data-a="'+esc(s.id)+'"><span class="ib">'+ic(s.icon)+'</span><b>'+esc(L(s.en,s.hi))+'</b></button>'}).join('');
+  var phone=[c.phone,c.phone2].filter(Boolean).map(function(q){return esc(phoneShow(q))}).join(' · ')||'<span class="muted">'+E('Number will be added soon','नंबर जल्द जोड़ा जाएगा')+'</span>';
+  return '<section class="hero"><div class="hero-t"><span class="eyebrow">'+E('Eye clinic · Kakor, Auraiya','आँखों का क्लिनिक · ककोर, औरैया')+'</span>'+
+   '<h1>'+E('Clear sight, close to home.','साफ़ नज़र, आपके अपने क्षेत्र में।')+'</h1>'+
+   '<p>'+E('Eye tests, cataract guidance, eye treatment, spectacles and repairs in one place.','आँखों की जाँच, मोतियाबिंद परामर्श, इलाज, चश्मे और मरम्मत, सब एक जगह।')+'</p>'+
+   '<p class="dr">'+esc(L(c.doctor,c.doctorHi))+'</p>'+
+   '<div class="row"><button class="btn pop" data-act="tab" data-a="book">'+ic('calendar')+E('Book a visit','बुक करें')+'</button>'+contactBtns()+'</div></div>'+
+   '<div class="chart" aria-hidden="true"><span style="font-size:46px">E</span><span style="font-size:34px">F P</span><span style="font-size:24px">T O Z</span><span style="font-size:17px">L P E D</span><span style="font-size:12px">P E C F D</span></div></section>'+
+   '<section class="strip"><div><span class="eyebrow">'+E('Complete pair','पूरा चश्मा')+'</span><br><b>'+rupee(P.frameBase)+' + '+rupee(P.lensBase)+' = '+rupee(P.frameBase+P.lensBase)+'</b><div class="small">'+E('Frame + lens. Coatings and special lenses cost extra.','फ्रेम + लेंस। कोटिंग और खास लेंस का अलग।')+'</div></div>'+
+   '<button class="btn solid" data-act="svc" data-a="glasses">'+E('Build yours','अपना बनाएँ')+ic('arrow')+'</button></section>'+
+   probSection()+'<h2>'+E('What we do','हमारी सेवाएँ')+'</h2><div class="tiles">'+tiles+'</div>'+
+   '<section class="card"><h3>'+E('Visit the clinic','क्लिनिक आएँ')+'</h3>'+
+   '<div class="info">'+ic('pin')+'<div>'+esc(L(c.address,c.addressHi))+'</div></div>'+
+   '<div class="info">'+ic('clock')+'<div>'+esc(L(c.timings,c.timingsHi))+'</div></div>'+
+   '<div class="info">'+ic('phone')+'<div>'+phone+'</div></div>'+
+   '<a class="btn soft" href="'+esc(mapLink())+'" target="_blank" rel="noopener">'+ic('pin')+E('Open in Maps','नक्शे में खोलें')+'</a></section>';
+}
+function viewCare(){
+  if(ui.prob)return viewProb();
+  var cards=S.services.map(function(s){
+    return '<article class="card"><div class="row" style="flex-wrap:nowrap"><span class="pill">'+ic(s.icon)+'</span><h3>'+esc(L(s.en,s.hi))+'</h3></div><p class="muted">'+esc(L(s.d,s.dh))+'</p>'+
+     '<div class="row"><button class="btn brand sm" data-act="svc" data-a="'+esc(s.id)+'">'+(s.id==='glasses'||s.id==='repair'?E('Open','खोलें'):E('Book this','बुक करें'))+'</button></div></article>'}).join('');
+  var q=[['Is my cataract ready for surgery, or can we wait and watch?','क्या मेरा मोतियाबिंद ऑपरेशन लायक हो गया है, या अभी देखते रहें?'],['Which lens options are available and what do they cost?','कौन-से लेंस विकल्प हैं और उनका खर्च कितना है?'],['How long is recovery and what care is needed afterwards?','ठीक होने में कितना समय लगेगा और बाद में क्या देखभाल करनी होगी?'],['Do I have any other eye problem that can affect the result?','क्या मुझे कोई और आँख की समस्या है जो नतीजे पर असर डाल सकती है?']];
+  var w=[['Sudden loss or a sharp drop in vision','अचानक दिखना बंद होना या तेज़ी से कम होना'],['Eye injury, or a chemical splash in the eye','आँख में चोट या केमिकल चला जाना'],['Severe eye pain with redness','तेज़ दर्द के साथ आँख लाल होना'],['Sudden flashes of light or many new floaters','अचानक रोशनी की चमक या बहुत सारे नए काले धब्बे'],['Double vision that starts suddenly','अचानक दोहरा दिखना']];
+  return '<h2>'+E('Eye care','आँखों की देखभाल')+'</h2>'+probSection()+cards+
+   '<section class="card"><h3>'+E('Thinking about cataract surgery?','मोतियाबिंद के ऑपरेशन के बारे में सोच रहे हैं?')+'</h3>'+
+   '<p class="muted">'+E('Common signs: cloudy or blurry vision, glare from lights at night, faded colours, and glasses number changing often.','आम लक्षण: धुँधला दिखना, रात में रोशनी चुभना, रंग फीके दिखना, चश्मे का नंबर बार-बार बदलना।')+'</p>'+
+   '<b>'+E('Questions to ask at your consultation','परामर्श में ये सवाल पूछें')+'</b><ul class="checklist">'+q.map(function(x){return '<li>'+E(x[0],x[1])+'</li>'}).join('')+'</ul>'+
+   '<button class="btn brand" data-act="bookfor" data-a="cataract">'+ic('calendar')+E('Book cataract consultation','मोतियाबिंद परामर्श बुक करें')+'</button></section>'+
+   '<section class="card warn"><h3>'+ic('alert')+' '+E('See a doctor soon if you have','तुरंत डॉक्टर को दिखाएँ अगर')+'</h3><ul class="checklist">'+w.map(function(x){return '<li>'+E(x[0],x[1])+'</li>'}).join('')+'</ul>'+
+   '<p class="small">'+E('This is general guidance, not a diagnosis. For an injury or sudden vision loss, go to the nearest hospital or call the clinic.','यह सामान्य जानकारी है, जाँच का विकल्प नहीं। चोट या अचानक दिखना बंद होने पर नज़दीकी अस्पताल जाएँ या क्लिनिक को फ़ोन करें।')+'</p></section>';
+}
+function viewEyewear(){
+  var P=S.prices;
+  var seg=[['frames',['Frames','फ्रेम']],['custom',['Customize','अपना बनाएँ']],['repair',['Repair','मरम्मत']]].map(function(s){
+    return '<button class="chip" data-act="seg" data-a="'+s[0]+'" aria-pressed="'+(ui.seg===s[0])+'">'+esc(lbl(s[1]))+'</button>'}).join('');
+  var body=ui.seg==='custom'?viewCustom():ui.seg==='repair'?viewRepair():viewFrames();
+  return '<h2>'+E('Eyewear','चश्मे')+'</h2><div class="chips" role="group" aria-label="Eyewear">'+seg+'</div>'+body;
+}
+function viewFrames(){
+  var P=S.prices,keys=Object.keys(SHAPE);
+  var chips=[['all',['All','सभी']]].concat(keys.map(function(k){return [k,SHAPE[k].n]})).concat([['kids',['Kids','बच्चे']]]).map(function(f){
+    return '<button class="chip" data-act="filter" data-a="'+f[0]+'" aria-pressed="'+(ui.filter===f[0])+'">'+esc(lbl(f[1]))+'</button>'}).join('');
+  var list=S.frames.filter(function(f){return ui.filter==='all'||(ui.filter==='kids'?f.kids:f.shape===ui.filter)});
+  var cards=list.map(function(f){
+    var im=safeImg(f.img);
+    return '<article class="frame"><div class="art">'+(im?'<img class="photo" src="'+esc(im)+'" alt="'+esc(f.name)+'" loading="lazy">':glasses({shape:f.shape,type:f.type,mat:f.mat,color:f.color,size:f.kids?'S':'M',lens:'single',coats:[]}))+'</div>'+
+     '<b>'+esc(f.name)+'</b><span class="muted small">'+esc(lbl(SHAPE[f.shape]?SHAPE[f.shape].n:['']))+' · '+esc(lbl(MAT[f.mat]||['']))+'</span>'+
+     '<span class="price">'+rupee(f.price)+'</span><button class="btn brand sm" data-act="czframe" data-a="'+esc(f.id)+'">'+E('Customize','अपना बनाएँ')+'</button></article>'}).join('');
+  return '<div class="card"><span class="muted small">'+E('Frame','फ्रेम')+' '+rupee(P.frameBase)+' + '+E('Lens','लेंस')+' '+rupee(P.lensBase)+' = <b>'+rupee(P.frameBase+P.lensBase)+'</b></span></div>'+
+   '<div class="chips" role="group" aria-label="Filter">'+chips+'</div>'+
+   (cards?'<div class="grid2">'+cards+'</div>':'<div class="card muted">'+E('No frames in this style yet.','इस स्टाइल के फ्रेम अभी नहीं हैं।')+'</div>')+
+   '<p class="muted small">'+E('Prices shown are for the frame only. Lens is extra.','दिखाई गई कीमत सिर्फ़ फ्रेम की है। लेंस अलग।')+'</p>';
+}
+function viewCustom(){
+  var c=ui.cz,P=S.prices;
+  var pick=function(arr,key){return arr.map(function(a){return '<button class="chip" data-act="cz" data-a="'+key+'" data-b="'+a[0]+'" aria-pressed="'+(c[key]===a[0])+'">'+esc(lbl(a[1]))+'</button>'}).join('')};
+  var shapes=Object.keys(SHAPE).map(function(k){return '<button class="shape" data-act="cz" data-a="shape" data-b="'+k+'" aria-pressed="'+(c.shape===k)+'">'+shapeIcon(k)+'<span>'+esc(lbl(SHAPE[k].n))+'</span></button>'}).join('');
+  var sw=COLORS.map(function(k){return '<button class="sw" style="background:'+k[0]+'" data-act="cz" data-a="color" data-b="'+k[0]+'" aria-pressed="'+(c.color===k[0])+'" aria-label="'+esc(lbl(k[1]))+'"></button>'}).join('');
+  var types=Object.keys(TYPE).map(function(k){return '<button class="chip" data-act="cz" data-a="type" data-b="'+k+'" aria-pressed="'+(c.type===k)+'">'+esc(lbl(TYPE[k]))+'</button>'}).join('');
+  var mats=Object.keys(MAT).map(function(k){return '<button class="chip" data-act="cz" data-a="mat" data-b="'+k+'" aria-pressed="'+(c.mat===k)+'">'+esc(lbl(MAT[k]))+'</button>'}).join('');
+  var coats=COATS.map(function(k){var on=c.coats.indexOf(k)>-1;return '<button class="chip" data-act="czcoat" data-a="'+k+'" aria-pressed="'+on+'">'+esc(lbl(ADD[k]))+' <small>+'+rupee(P.add[k])+'</small></button>'}).join('');
+  var lines=czLines().map(function(l){return '<div><span>'+esc(l[0])+'</span><span>'+(l[1]?rupee(l[1]):E('Included','शामिल'))+'</span></div>'}).join('')+'<div><span>'+E('Estimated total','अनुमानित कुल')+'</span><span>'+rupee(czTotal())+'</span></div>';
+  var colName=(COLORS.filter(function(x){return x[0]===c.color})[0]||['',['Custom','अपना']])[1];
+  var w=waLink(czText());
+  return '<div class="pv"><div class="art">'+glasses(c)+'</div><div class="tot"><span class="muted small">'+(c.name?esc(c.name)+' · ':'')+esc(lbl(SHAPE[c.shape].n))+' · '+esc(lbl(colName))+'</span><b>'+rupee(czTotal())+'</b></div></div>'+
+   '<section class="card"><div class="group"><h3>'+E('Shape','आकार')+'</h3><div class="shapes">'+shapes+'</div></div>'+
+   '<div class="group"><h3>'+E('Frame type','फ्रेम का प्रकार')+'</h3><div class="wrapchips">'+types+'</div></div>'+
+   '<div class="group"><h3>'+E('Material','सामग्री')+'</h3><div class="wrapchips">'+mats+'</div></div>'+
+   '<div class="group"><h3>'+E('Colour','रंग')+'</h3><div class="swatches">'+sw+'</div></div>'+
+   '<div class="group"><h3>'+E('Size','साइज़')+'</h3><div class="wrapchips">'+pick(SIZES,'size')+'</div></div></section>'+
+   '<section class="card"><div class="group"><h3>'+E('Lens type','लेंस का प्रकार')+'</h3><div class="wrapchips">'+pick(LENS,'lens')+'</div></div>'+
+   '<div class="group"><h3>'+E('Lens thickness','लेंस की मोटाई')+'</h3><div class="wrapchips"><button class="chip" data-act="czthin" data-a="0" aria-pressed="'+(!c.thin)+'">'+E('Standard','सामान्य')+'</button><button class="chip" data-act="czthin" data-a="1" aria-pressed="'+c.thin+'">'+E('Thin','पतला')+' <small>+'+rupee(P.add.thin)+'</small></button></div></div>'+
+   '<div class="group"><h3>'+E('Coatings','कोटिंग')+'</h3><div class="wrapchips">'+coats+'</div></div>'+
+   '<p class="muted small">'+E('Bring your prescription, or get an eye test at the clinic.','अपना पर्चा लाएँ या क्लिनिक में आँखों की जाँच कराएँ।')+'</p></section>'+
+   '<section class="card"><h3>'+E('Price','कीमत')+'</h3><div class="lines">'+lines+'</div><p class="muted small">'+E('Final price is confirmed at the clinic.','अंतिम कीमत क्लिनिक में तय होगी।')+'</p></section>'+
+   '<section class="card"><h3>'+E('Send my design to the clinic','अपना डिज़ाइन क्लिनिक को भेजें')+'</h3>'+meFields('cz')+
+   '<div class="field"><label for="msg">'+E('Message for the clinic','क्लिनिक के लिए संदेश')+'</label><textarea id="msg" readonly>'+esc(czText())+'</textarea></div>'+sendBtns(w)+'</section>';
+}
+function meFields(p){
+  return '<div class="field"><label for="'+p+'n">'+E('Your name','आपका नाम')+'</label><input id="'+p+'n" data-me="name" value="'+esc(ui.me.name)+'" autocomplete="name"></div>'+
+   '<div class="field"><label for="'+p+'p">'+E('Phone number','फ़ोन नंबर')+'</label><input id="'+p+'p" data-me="phone" inputmode="tel" value="'+esc(ui.me.phone)+'" autocomplete="tel"></div>'+
+   '<div class="field"><label for="'+p+'t">'+E('Notes (optional)','कुछ बताना चाहें (वैकल्पिक)')+'</label><input id="'+p+'t" data-me="note" value="'+esc(ui.me.note)+'"></div>';
+}
+function sendBtns(w){
+  return '<div class="row">'+(w?'<a class="btn pop" id="waBtn" href="'+esc(w)+'" target="_blank" rel="noopener">'+ic('chat')+E('Open WhatsApp','WhatsApp खोलें')+'</a>':'<button class="btn pop" id="waBtn" disabled>'+ic('chat')+E('Open WhatsApp','WhatsApp खोलें')+'</button>')+
+   '<button class="btn soft" data-act="copy" data-a="msg">'+ic('copy')+E('Copy message','संदेश कॉपी करें')+'</button></div>'+
+   '<p class="muted small">'+(w?E('Nothing is sent until you press send in WhatsApp. The clinic will confirm.','WhatsApp में भेजने तक कुछ नहीं जाता। क्लिनिक आपको पक्का करके बताएगा।'):E('The clinic WhatsApp number is not added yet. Copy the message and send it once the number is available.','क्लिनिक का WhatsApp नंबर अभी जोड़ा नहीं गया है। संदेश कॉपी करें और नंबर आने पर भेजें।'))+'</p>';
+}
+function viewRepair(){
+  var rs=S.prices.repairs.map(function(r,i){
+    return '<article class="card"><div class="row" style="justify-content:space-between;flex-wrap:nowrap"><h3>'+esc(L(r.en,r.hi))+'</h3><span class="price">'+E('from','से')+' '+rupee(r.price)+'</span></div>'+
+     '<div class="row"><button class="btn brand sm" data-act="repairbook" data-a="'+i+'">'+ic('calendar')+E('Book repair','मरम्मत बुक करें')+'</button></div></article>'}).join('');
+  return '<div class="card"><div class="row" style="flex-wrap:nowrap">'+ic('wrench')+'<p>'+E('Bring your spectacles. Tell us the problem and we confirm the cost before we start.','अपना चश्मा लाएँ। समस्या बताएँ, काम शुरू करने से पहले खर्च बताया जाएगा।')+'</p></div></div>'+rs+
+   '<p class="muted small">'+E('Repair prices are a starting point and can change with the damage.','मरम्मत की कीमत शुरुआती है, नुकसान के हिसाब से बदल सकती है।')+'</p>';
+}
+function viewBook(){
+  var b=ui.book,today=new Date(),ds=today.getFullYear()+'-'+String(today.getMonth()+1).padStart(2,'0')+'-'+String(today.getDate()).padStart(2,'0');
+  var opts='<option value="">'+E('Not sure yet','अभी तय नहीं')+'</option>'+S.services.map(function(s){return '<option value="'+esc(s.id)+'"'+(b.svc===s.id?' selected':'')+'>'+esc(L(s.en,s.hi))+'</option>'}).join('');
+  var slots=[['Morning','सुबह'],['Afternoon','दोपहर'],['Evening','शाम']].map(function(s){return '<button class="chip" data-act="slot" data-a="'+s[0]+'" aria-pressed="'+(b.slot===s[0])+'">'+esc(lbl(s))+'</button>'}).join('');
+  var w=waLink(bookText());
+  return '<h2>'+E('Book a visit','विज़िट बुक करें')+'</h2><section class="card">'+
+   '<div class="field"><label for="bsvc">'+E('Service','सेवा')+'</label><select id="bsvc" data-bk="svc">'+opts+'</select></div>'+
+   '<div class="field"><label for="bdate">'+E('Preferred date','पसंदीदा तारीख')+'</label><input id="bdate" type="date" min="'+ds+'" data-bk="date" value="'+esc(b.date)+'"></div>'+
+   '<div class="field"><label>'+E('Preferred time','पसंदीदा समय')+'</label><div class="wrapchips">'+slots+'</div></div>'+meFields('bk')+'</section>'+
+   '<section class="card"><div class="field"><label for="msg">'+E('Message for the clinic','क्लिनिक के लिए संदेश')+'</label><textarea id="msg" readonly>'+esc(bookText())+'</textarea></div>'+sendBtns(w)+'</section>';
+}
+function viewAbout(){
+  if(ui.admin)return viewAdmin();
+  var c=S.clinic,n=intl(c.phone);
+  return '<h2>'+E('About the clinic','क्लिनिक के बारे में')+'</h2>'+
+   '<section class="card"><div class="row" style="flex-wrap:nowrap"><span class="avatar">VT</span><div><h3>'+esc(L(c.doctor,c.doctorHi))+'</h3><p class="muted">'+E('Eye consultation, cataract guidance and eye treatment','आँखों की जाँच, मोतियाबिंद परामर्श और इलाज')+'</p></div></div></section>'+
+   '<section class="card"><h3>'+esc(L(c.name,c.nameHi))+'</h3>'+
+   '<div class="info">'+ic('pin')+'<div>'+esc(L(c.address,c.addressHi))+'</div></div>'+
+   '<div class="info">'+ic('clock')+'<div>'+esc(L(c.timings,c.timingsHi))+'</div></div>'+
+   '<div class="info">'+ic('phone')+'<div>'+([c.phone,c.phone2].filter(Boolean).map(function(q){return esc(phoneShow(q))}).join(' · ')||'<span class="muted">'+E('Not added yet','अभी जोड़ा नहीं गया')+'</span>')+'</div></div>'+
+   (c.whatsapp?'<div class="info">'+ic('chat')+'<div>WhatsApp '+esc(phoneShow(c.whatsapp))+'</div></div>':'')+
+   '<div class="row"><a class="btn brand" href="'+esc(mapLink())+'" target="_blank" rel="noopener">'+ic('pin')+E('Directions','रास्ता देखें')+'</a>'+[c.phone,c.phone2].map(function(q){var m=intl(q);return m?'<a class="btn soft" href="tel:+'+m+'">'+ic('phone')+E('Call','कॉल करें')+' '+esc(digits(q).slice(-10))+'</a>':''}).join('')+'</div></section>'+
+   '<button class="btn soft" data-act="adminopen">'+ic('lock')+E('Clinic login','क्लिनिक लॉगिन')+'</button>';
+}
+/* ---------- admin ---------- */
+function fld(label,path,val,type,id){
+  var i='a_'+path.replace(/\./g,'_');
+  return '<div class="field"><label for="'+i+'">'+esc(label)+'</label><input id="'+i+'" data-bind="'+path+'" data-t="'+(type||'text')+'" type="'+(type==='number'?'number':'text')+'"'+(type==='number'?' inputmode="decimal" min="0"':'')+' value="'+esc(val)+'"></div>';
+}
+function viewAdmin(){
+  if(!ui.adminOK){
+    return '<h2>'+E('Clinic login','क्लिनिक लॉगिन')+'</h2><section class="card"><p class="muted">'+E('Enter the clinic PIN to edit numbers, prices, frames and services.','नंबर, कीमत, फ्रेम और सेवाएँ बदलने के लिए क्लिनिक का PIN डालें।')+'</p>'+
+     '<div class="field"><label for="pin">PIN</label><input id="pin" type="password" inputmode="numeric" autocomplete="off"></div>'+
+     '<div class="row"><button class="btn brand" data-act="unlock">'+ic('lock')+E('Unlock','खोलें')+'</button><button class="btn soft" data-act="adminclose">'+E('Back','वापस')+'</button></div></section>';
+  }
+  var tabs=[['contact','Contact','संपर्क'],['prices','Prices','कीमत'],['frames','Frames','फ्रेम'],['services','Services','सेवाएँ']].map(function(t){return '<button class="chip" data-act="atab" data-a="'+t[0]+'" aria-pressed="'+(ui.atab===t[0])+'">'+E(t[1],t[2])+'</button>'}).join('');
+  var body=ui.atab==='prices'?adminPrices():ui.atab==='frames'?adminFrames():ui.atab==='services'?adminServices():adminContact();
+  return '<h2>'+E('Clinic admin','क्लिनिक एडमिन')+'</h2>'+
+   '<section class="card"><p class="small muted">'+E('Changes show on this phone at once. To update the app for everyone, press the button below and upload the downloaded index.html to GitHub.','बदलाव इसी फ़ोन पर तुरंत दिखते हैं। सबके लिए अपडेट करने के लिए नीचे बटन दबाएँ और डाउनलोड हुई index.html फ़ाइल GitHub पर अपलोड करें।')+'</p>'+
+   '<div class="row"><button class="btn pop" data-act="publish">'+ic('up')+E('Download updated file','अपडेट की हुई फ़ाइल डाउनलोड करें')+'</button><button class="btn soft" data-act="adminclose">'+ic('lock')+E('Lock','लॉक करें')+'</button></div></section>'+
+   '<div class="chips">'+tabs+'</div>'+body;
+}
+function adminContact(){
+  var c=S.clinic;
+  return '<section class="card"><h3>'+E('Phone numbers','फ़ोन नंबर')+'</h3>'+
+   fld('Doctor phone 1 (10 digits)','clinic.phone',c.phone)+fld('Doctor phone 2 (10 digits)','clinic.phone2',c.phone2)+fld('WhatsApp number (leave empty to use phone 1)','clinic.whatsapp',c.whatsapp)+'</section>'+
+   '<section class="card"><h3>'+E('Clinic details','क्लिनिक की जानकारी')+'</h3>'+
+   fld('Clinic name','clinic.name',c.name)+fld('Clinic name (Hindi)','clinic.nameHi',c.nameHi)+
+   fld('Doctor','clinic.doctor',c.doctor)+fld('Doctor (Hindi)','clinic.doctorHi',c.doctorHi)+
+   fld('Address','clinic.address',c.address)+fld('Address (Hindi)','clinic.addressHi',c.addressHi)+
+   fld('Timings','clinic.timings',c.timings)+fld('Timings (Hindi)','clinic.timingsHi',c.timingsHi)+'</section>'+
+   '<section class="card"><h3>PIN</h3>'+fld('Admin PIN','pin',S.pin)+'<p class="small muted">'+E('The PIN only hides these screens. Only the person who owns the GitHub page can make changes live.','PIN सिर्फ़ ये स्क्रीन छिपाता है। बदलाव सिर्फ़ GitHub पेज का मालिक ही सबके लिए लागू कर सकता है।')+'</p></section>';
+}
+function adminPrices(){
+  var P=S.prices;
+  var add=Object.keys(ADD).map(function(k){return fld(ADD[k][0]+' (extra ₹)','prices.add.'+k,P.add[k],'number')}).join('');
+  var rep=P.repairs.map(function(r,i){return '<div class="rowcard">'+fld('Repair name','prices.repairs.'+i+'.en',r.en)+fld('Hindi name','prices.repairs.'+i+'.hi',r.hi)+fld('From price ₹','prices.repairs.'+i+'.price',r.price,'number')+
+    '<div class="field"><label>&nbsp;</label>'+delBtn('repair',i)+'</div></div>'}).join('');
+  return '<section class="card"><h3>'+E('Frame and lens','फ्रेम और लेंस')+'</h3>'+fld('Frame price ₹','prices.frameBase',P.frameBase,'number')+fld('Lens price ₹','prices.lensBase',P.lensBase,'number')+'</section>'+
+   '<section class="card"><h3>'+E('Extras in the customizer','कस्टमाइज़र के अतिरिक्त चार्ज')+'</h3><p class="small muted">'+E('These are sample prices. Change them to your real rates.','ये नमूना कीमतें हैं। अपनी असली दरें डालें।')+'</p>'+add+'</section>'+
+   '<section class="card"><h3>'+E('Repair prices','मरम्मत की कीमत')+'</h3><p class="small muted">'+E('Sample prices. Change them to your real rates.','नमूना कीमतें। अपनी असली दरें डालें।')+'</p>'+rep+'<button class="btn soft" data-act="add" data-a="repair">'+ic('plus')+E('Add repair','मरम्मत जोड़ें')+'</button></section>';
+}
+function delBtn(kind,i){var on=ui.confirm===kind+i;return '<button class="btn soft sm" data-act="del" data-a="'+kind+'" data-b="'+i+'">'+ic('trash')+(on?E('Tap again','फिर दबाएँ'):E('Remove','हटाएँ'))+'</button>'}
+function sel(label,path,val,obj){
+  var i='a_'+path.replace(/\./g,'_');
+  return '<div class="field"><label for="'+i+'">'+esc(label)+'</label><select id="'+i+'" data-bind="'+path+'">'+Object.keys(obj).map(function(k){return '<option value="'+k+'"'+(val===k?' selected':'')+'>'+esc(obj[k][0]||obj[k].n[0])+'</option>'}).join('')+'</select></div>';
+}
+function adminFrames(){
+  var shapesObj={};Object.keys(SHAPE).forEach(function(k){shapesObj[k]=SHAPE[k].n});
+  var rows=S.frames.map(function(f,i){var p='frames.'+i+'.';return '<div class="rowcard"><div class="full art" style="background:var(--surface2);border-radius:12px;padding:6px">'+glasses({shape:f.shape,type:f.type,mat:f.mat,color:f.color,size:'M',lens:'single',coats:[]})+'</div>'+
+    photoField(f,+i)+fld('Name',p+'name',f.name)+fld('Price ₹',p+'price',f.price,'number')+sel('Shape',p+'shape',f.shape,shapesObj)+sel('Frame type',p+'type',f.type,TYPE)+sel('Material',p+'mat',f.mat,MAT)+
+    '<div class="field"><label for="a_f'+i+'c">Colour</label><input id="a_f'+i+'c" type="color" data-bind="'+p+'color" value="'+esc(f.color)+'"></div>'+
+    '<div class="check"><input id="a_f'+i+'k" type="checkbox" data-bind="'+p+'kids" data-t="bool"'+(f.kids?' checked':'')+'><label for="a_f'+i+'k">'+E('Kids frame','बच्चों का फ्रेम')+'</label></div>'+delBtn('frame',i)+'</div>'}).join('');
+  return '<section class="card"><h3>'+E('Frame catalog','फ्रेम सूची')+'</h3>'+rows+'<button class="btn soft" data-act="add" data-a="frame">'+ic('plus')+E('Add frame','फ्रेम जोड़ें')+'</button></section>';
+}
+function adminServices(){
+  var rows=S.services.map(function(s,i){var p='services.'+i+'.';return '<div class="rowcard">'+fld('Name',p+'en',s.en)+fld('Name (Hindi)',p+'hi',s.hi)+'<div class="full">'+fld('Description',p+'d',s.d)+'</div><div class="full">'+fld('Description (Hindi)',p+'dh',s.dh)+'</div>'+delBtn('service',i)+'</div>'}).join('');
+  return '<section class="card"><h3>'+E('Services','सेवाएँ')+'</h3>'+rows+'<button class="btn soft" data-act="add" data-a="service">'+ic('plus')+E('Add service','सेवा जोड़ें')+'</button></section>';
+}
+function setPath(path,val){
+  var k=path.split('.'),o=S;
+  for(var i=0;i<k.length-1;i++)o=o[k[i]];
+  o[k[k.length-1]]=val;
+}
+async function publishAll(){
+  var next=clone(S);next.rev=(base.rev||0)+1;
+  var json=JSON.stringify(next).replace(/</g,'\\u003c');
+  var text='';
+  try{var r=await fetch(location.href.split('#')[0],{cache:'no-store'});text=await r.text()}catch(e){}
+  var re=/(<script type="application\/json" id="cfg">)[\s\S]*?(<\/script>)/;
+  if(text&&re.test(text)){
+    var out=text.replace(re,function(m,a,b){return a+json+b});
+    var blob=new Blob([out],{type:'text/html'}),a=document.createElement('a');
+    a.href=URL.createObjectURL(blob);a.download='index.html';document.body.appendChild(a);a.click();a.remove();
+    setTimeout(function(){URL.revokeObjectURL(a.href)},4000);
+    toast(L('Downloaded index.html. Upload it to GitHub to update everyone.','index.html डाउनलोड हो गई। सबके लिए अपडेट करने को इसे GitHub पर अपलोड करें।'));
+  }else{
+    try{await navigator.clipboard.writeText(json);toast(L('Settings copied. Paste them into the cfg block of index.html.','सेटिंग कॉपी हो गईं। इन्हें index.html के cfg ब्लॉक में पेस्ट करें।'))}
+    catch(e){toast(L('Open the app from its web address, not from a file, to download the update.','अपडेट डाउनलोड करने के लिए ऐप को फ़ाइल से नहीं, वेब पते से खोलें।'))}
+  }
+}
+
+/* ---------- shell ---------- */
+function view(){
+  switch(ui.tab){case 'care':return viewCare();case 'eyewear':return viewEyewear();case 'book':return viewBook();case 'about':return viewAbout();default:return viewHome()}
+}
+function render(keep){
+  var y=window.scrollY;
+  $('#app').innerHTML=header()+'<main>'+view()+'</main>'+tabbar();
+  document.documentElement.lang=lang==='hi'?'hi':'en';
+  window.scrollTo(0,keep?y:0);
+}
+function setTab(t){ui.tab=t;if(location.hash!=='#'+t){try{location.hash=t}catch(e){}}render()}
+window.addEventListener('hashchange',function(){var h=location.hash.slice(1);if(TABS.indexOf(h)>-1&&h!==ui.tab){ui.tab=h;render()}});
+
+document.addEventListener('click',function(e){
+  var b=e.target.closest('[data-act]');if(!b)return;
+  var a=b.dataset.act,x=b.dataset.a,y=b.dataset.b;
+  if(a==='tab'){ui.prob='';setTab(x)}
+  else if(a==='lang'){lang=lang==='hi'?'en':'hi';ls.set('njnpk.lang',lang);render(true)}
+  else if(a==='theme'){theme=isDark()?'light':'dark';ls.set('njnpk.theme',theme);document.documentElement.setAttribute('data-theme',theme);render(true)}
+  else if(a==='seg'){ui.seg=x;render()}
+  else if(a==='filter'){ui.filter=x;render(true)}
+  else if(a==='svc'){if(x==='glasses'){ui.seg='frames';setTab('eyewear')}else if(x==='repair'){ui.seg='repair';setTab('eyewear')}else{ui.book.svc=x;setTab('book')}}
+  else if(a==='prob'){ui.prob=x;setTab('care')}
+  else if(a==='probback'){ui.prob='';render()}
+  else if(a==='preset'){var pp=PROBS.filter(function(q){return q.id===x})[0];if(pp&&pp.preset){var nz={shape:'round',type:'full',mat:'plastic',color:'#1A1A1A',size:'M',lens:'single',thin:false,coats:[],base:null,name:''};Object.keys(pp.preset).forEach(function(k){var v=pp.preset[k];nz[k]=Array.isArray(v)?v.slice():v});ui.cz=nz;ui.seg='custom';ui.prob='';setTab('eyewear')}}
+  else if(a==='rmimg'){delete S.frames[+x].img;persist();render(true)}
+  else if(a==='bookfor'){ui.book.svc=x;setTab('book')}
+  else if(a==='repairbook'){var r=S.prices.repairs[+x];ui.book.svc='repair';ui.me.note='Repair: '+(r?r.en:'');setTab('book')}
+  else if(a==='cz'){ui.cz[x]=y;ui.cz.name='';if(x==='lens'||x==='shape'||x==='type'||x==='mat'||x==='color'||x==='size'){}render(true)}
+  else if(a==='czthin'){ui.cz.thin=x==='1';render(true)}
+  else if(a==='czcoat'){var i=ui.cz.coats.indexOf(x);if(i>-1)ui.cz.coats.splice(i,1);else ui.cz.coats.push(x);render(true)}
+  else if(a==='czframe'){var f=S.frames.filter(function(q){return q.id===x})[0];if(f){ui.cz={shape:f.shape,type:f.type,mat:f.mat,color:f.color,size:f.kids?'S':'M',lens:'single',thin:false,coats:[],base:f.price,name:f.name};ui.seg='custom';render()}}
+  else if(a==='slot'){ui.book.slot=ui.book.slot===x?'':x;render(true)}
+  else if(a==='copy'){var el=$('#'+x);if(!el)return;var done=function(){toast(L('Message copied','संदेश कॉपी हो गया'))};var fb=function(){el.focus();el.select();toast(L('Select and copy the text','टेक्स्ट चुनकर कॉपी करें'))};
+    try{navigator.clipboard.writeText(el.value).then(done,fb)}catch(err){fb()}}
+  else if(a==='adminopen'){ui.admin=true;render()}
+  else if(a==='adminclose'){ui.admin=false;ui.adminOK=false;render()}
+  else if(a==='unlock'){var p=$('#pin');if(p&&p.value===String(S.pin)){ui.adminOK=true;render()}else toast(L('Wrong PIN','PIN गलत है'))}
+  else if(a==='atab'){ui.atab=x;render()}
+  else if(a==='add'){
+    if(x==='frame')S.frames.push({id:'f'+Date.now(),name:'New frame',shape:'round',type:'full',mat:'plastic',color:'#1A1A1A',price:S.prices.frameBase});
+    if(x==='repair')S.prices.repairs.push({id:'r'+Date.now(),en:'New repair',hi:'',price:0});
+    if(x==='service')S.services.push({id:'s'+Date.now(),icon:'eye',tone:'mint',en:'New service',hi:'',d:'',dh:''});
+    persist();render(true)}
+  else if(a==='del'){
+    var key=x+y;if(ui.confirm!==key){ui.confirm=key;render(true);return}
+    ui.confirm='';var n=+y;
+    if(x==='frame')S.frames.splice(n,1);if(x==='repair')S.prices.repairs.splice(n,1);if(x==='service')S.services.splice(n,1);
+    persist();render(true)}
+  else if(a==='publish')publishAll();
+});
+document.addEventListener('input',function(e){
+  var t=e.target;
+  if(t.dataset.me){ui.me[t.dataset.me]=t.value;updateMsg()}
+  else if(t.dataset.bk){ui.book[t.dataset.bk]=t.value;updateMsg()}
+});
+document.addEventListener('change',function(e){
+  var t=e.target;if(!t.dataset.bind)return;
+  var v=t.dataset.t==='number'?(parseFloat(t.value)||0):t.dataset.t==='bool'?t.checked:t.value;
+  setPath(t.dataset.bind,v);persist();render(true);
+});
+document.addEventListener('change',async function(e){
+  var t=e.target;if(t.dataset.upload==null||!t.files||!t.files[0])return;
+  var i=+t.dataset.upload,file=t.files[0];
+  try{
+    var bmp=await createImageBitmap(file),k=Math.min(1,800/Math.max(bmp.width,bmp.height)),cv=document.createElement('canvas');
+    cv.width=Math.round(bmp.width*k);cv.height=Math.round(bmp.height*k);
+    cv.getContext('2d').drawImage(bmp,0,0,cv.width,cv.height);
+    S.frames[i].img=cv.toDataURL('image/jpeg',.8);persist();render(true);
+    toast(L('Photo added. Press Download updated file to keep it for everyone.','फ़ोटो जुड़ गई। सबके लिए रखने को अपडेट की हुई फ़ाइल डाउनलोड करें।'));
+  }catch(err){toast(L('Could not read the photo. Try a JPG or PNG.','फ़ोटो पढ़ी नहीं जा सकी। JPG या PNG चुनें।'))}
+});
+render();
+})();
+</script>
+</body>
+</html>
